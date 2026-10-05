@@ -1,62 +1,129 @@
-# Divyesh Kamalanaban — Portfolio
+# Divyesh K — Material Design 3 Portfolio
 
-**Live:** [divyesh.is-a.dev](https://divyesh.is-a.dev/)
+**Live:** [divyesh.is-a.dev](https://divyesh.is-a.dev/)  
+**Design Authority:** [Google Material Design 3](https://m3.material.io/)  
+**Design System Documentation:** [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md)
 
-Personal portfolio site for myself — final-year ECE student at SRM Institute of Science and Technology, showcasing work across ML/AI systems, and full-stack engineering. Built as a fast, single-page React app and deployed on GitHub Pages under a custom domain.
+Personal AI engineering and software developer portfolio for Divyesh K, built strictly to the visual, elevation, typography, motion, and interaction principles of **Google Material Design 3 (M3)**.
 
-![Release](https://img.shields.io/github/v/release/Divyesh-Kamalanaban/divyesh-kamalanaban.github.io?label=version)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Stars](https://img.shields.io/github/stars/Divyesh-Kamalanaban/divyesh-kamalanaban.github.io)
+---
+
+## Architecture & Principles
+
+This website is not merely a collection of Material components—it behaves as a cohesive **Material Design digital product**:
+
+- **Semantic Color Roles:** 100% tokenized using M3 HCT tonal palettes (`primary`, `surface-container-lowest` to `highest`, `on-surface`, `outline`, `tertiary`).
+- **Typography Hierarchy:** Powered by variable Google Font `Roboto Flex`, mapping strictly to M3 typescale roles (`display-large`, `headline-medium`, `title-small`, `body-large`, `label-large`).
+- **Surface Elevation:** Elevation is communicated through tonal surfaces first, with subtle, contextual shadows.
+- **Component Integrity:** Reusable Material 3 components for Buttons, IconButtons, Cards, Chips, Top App Bar, Navigation Bar, Navigation Drawer, Dialog, Bottom Sheet, Lists, and Text Fields.
+- **Iconography:** Exclusively powered by **Material Symbols Rounded** with optical size and fill weighting.
+- **Adaptive Responsive Layout:** Semantic grids (4-column Compact with bottom Navigation Bar, 8-column Medium, 12-column Expanded).
+- **Theme System:** Dynamic Light, Dark, and System preference switcher with smooth tonal transitions.
 
 ---
 
 ## Tech Stack
 
-| Layer | Tools |
+| Layer | Technology |
 |---|---|
-| Framework | React 19 + React Router 7 |
-| Language | TypeScript |
-| Build tool | Vite 6 |
-| Styling | Tailwind CSS 4 |
-| Icons | Lucide React |
-| Linting | `tsc --noEmit` |
-| Hosting | GitHub Pages (custom domain via `CNAME`) |
-| CI/CD | GitHub Actions (`.github/workflows`) |
+| **Framework** | React 19 + React Router 7 |
+| **Language** | TypeScript (~5.8) |
+| **Build Tool** | Vite 6 |
+| **Design System** | Google Material Design 3 (Tokens + Tailwind CSS 4) |
+| **Typography** | Roboto Flex & Roboto Mono |
+| **Iconography** | Material Symbols Rounded |
+| **Hosting** | GitHub Pages (`CNAME: divyesh.is-a.dev`) |
+| **Testing/Linting** | `tsc --noEmit` + Vite Production Build |
 
-The project is a lightweight client-side SPA — no server-side rendering, no backend — optimized for fast load and easy iteration on content.
+---
 
-## Project Structure
+## Directory Structure
 
 ```
 .
-├── .github/workflows/   # GitHub Actions CI/CD for build & deploy
-├── public/assets/        # Static assets (images, icons, resume, etc.)
-├── src/                  # Application source (components, pages, routes)
-├── index.html            # App entry point
-├── vite.config.ts        # Vite build configuration
-├── tsconfig.json         # TypeScript configuration
-├── CNAME                 # Custom domain mapping (divyesh.is-a.dev)
-└── package.json
+├── public/                 # Static assets, CNAME, 404.html, resume
+│   ├── assets/             # Project screenshots and assets
+│   ├── 404.html            # GitHub Pages SPA router redirect
+│   ├── CNAME               # Custom domain (divyesh.is-a.dev)
+│   └── Divyesh_K_Resume.pdf
+├── src/
+│   ├── app/                # Application shell, routing, and providers
+│   │   ├── App.tsx         # Main app shell (TopAppBar, Drawer, NavigationBar)
+│   │   ├── routes.tsx      # Route definitions & scroll restoration
+│   │   └── providers/      # ThemeProvider (Light / Dark / System)
+│   ├── components/
+│   │   ├── material/       # Reusable Material Design 3 UI components
+│   │   │   ├── Button/
+│   │   │   ├── IconButton/
+│   │   │   ├── Card/
+│   │   │   ├── Chip/
+│   │   │   ├── TopAppBar/
+│   │   │   ├── NavigationBar/
+│   │   │   ├── NavigationDrawer/
+│   │   │   ├── Dialog/
+│   │   │   ├── BottomSheet/
+│   │   │   ├── TextField/
+│   │   │   ├── List/
+│   │   │   ├── Divider/
+│   │   │   ├── Snackbar/
+│   │   │   └── ProgressIndicator/
+│   │   └── portfolio/      # Product-specific portfolio compositions
+│   │       ├── Hero/       # Hero with abstract M3 geometric telemetry
+│   │       ├── ProjectCard/# Featured (SleeQC) and secondary cards
+│   │       ├── ProjectGrid/# Responsive project catalog grid
+│   │       ├── ExperienceList/# Interactive expandable career milestones
+│   │       ├── WritingList/# Technical publication cards
+│   │       ├── About/      # Large statement and conceptual skill groups
+│   │       ├── Contact/    # Contact headline, links & M3 form modal
+│   │       └── Footer/     # Minimal Material footer
+│   ├── pages/              # Routed pages
+│   │   ├── Home/           # Single-page complete flow
+│   │   ├── Work/           # All projects with category filtering
+│   │   ├── Project/        # Comprehensive project architecture detail
+│   │   ├── About/          # Dedicated background and capability page
+│   │   ├── Writing/        # Technical publications list
+│   │   ├── Article/        # In-depth editorial article layout
+│   │   └── Contact/        # Dedicated contact page
+│   ├── data/               # Decoupled content models
+│   │   ├── projects.ts     # Project details & architectural specs
+│   │   ├── experience.ts   # Airbus, NIT Trichy, Circle Communications
+│   │   ├── articles.ts     # Technical writing posts
+│   │   └── about.ts        # Skills and biographical data
+│   ├── styles/             # Design token layer
+│   │   ├── tokens.css      # M3 spacing, shape, elevation, state layers
+│   │   ├── theme-light.css # M3 light tonal palette
+│   │   ├── theme-dark.css  # M3 dark tonal palette
+│   │   ├── typography.css  # M3 typescale utility classes
+│   │   ├── motion.css      # M3 easings, durations & reduced motion
+│   │   └── globals.css     # Tailwind mapping & base styles
+│   ├── types.ts            # Core TypeScript interfaces
+│   ├── main.tsx            # App bootstrap
+│   └── index.css           # Global stylesheet entry
+├── DESIGN_SYSTEM.md        # Complete M3 token & component documentation
+├── package.json
+└── vite.config.ts
 ```
 
-## Features
+---
 
-- **Single-page portfolio** covering background, technical skill set, and project highlights
-- **Project showcase** spanning ML/AI research (fault detection, LLM quantization), agentic systems (SOC triage, multi-agent orchestration), embedded security (post-quantum cryptography on ESP32), and full-stack web platforms
-- **Responsive, component-driven UI** built with Tailwind's utility classes and React Router for client-side navigation
-- **Custom domain deployment** via GitHub Pages + `is-a.dev`, automated through GitHub Actions on every push to `main`
+## Local Development
 
-## Deployment
+```bash
+# Install dependencies
+npm install
 
-Pushes to `main` trigger a GitHub Actions workflow that builds the Vite app and publishes it to GitHub Pages. The `CNAME` file maps the deployment to the custom domain `divyesh.is-a.dev`.
+# Start local development server
+npm run dev
 
-## Contact
+# Type check
+npm run lint
 
-- Portfolio: [divyesh.is-a.dev](https://divyesh.is-a.dev/)
-- GitHub: [@Divyesh-Kamalanaban](https://github.com/Divyesh-Kamalanaban)
-- LinkedIn: [linkedin.com/in/divyesh-kamalanaban](https://linkedin.com/in/divyesh-kamalanaban)
-- Email: divyeshtalkswork@gmail.com
+# Build production bundle
+npm run build
+```
+
+---
 
 ## License
 
-MIT — feel free to reference the structure for your own portfolio, but please don't copy the content directly.
+MIT © 2026 Divyesh K
