@@ -1,0 +1,62 @@
+{
+  "greeting": "Hi, I’m Divyesh.",
+  "tagline": "AI at Airbus · Solving Engineering with AI",
+  "marqueeItems": [
+    "TENSORFLOW",
+    "PYTORCH",
+    "TRANSFORMERS",
+    "NEXT.JS",
+    "REACT",
+    "OLLAMA",
+    "ESP32-S3",
+    "PANDAPOWER",
+    "PRISMA",
+    "TINYML",
+    "BITSANDBYTES",
+    "POST-QUANTUM CRYPTO",
+    "LANGGRAPH",
+    "FASTAPI"
+  ],
+  "navigationCards": [
+    {
+      "id": "about",
+      "title": "About",
+      "subtitle": "Engineering philosophy, education, and research mission.",
+      "to": "/#about",
+      "hashId": "about",
+      "iconType": "person"
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "subtitle": "Selected work in ML, embedded AI, systems, and full-stack.",
+      "to": "/work",
+      "hashId": "work",
+      "iconType": "folder"
+    },
+    {
+      "id": "experience",
+      "title": "Experience",
+      "subtitle": "Roles at Airbus, NIT Trichy, and Circle Communications.",
+      "to": "/#experience",
+      "hashId": "experience",
+      "iconType": "work"
+    },
+    {
+      "id": "opensource",
+      "title": "Open Source",
+      "subtitle": "Published VS Code extensions, Hugging Face models & PRs.",
+      "to": "/#opensource",
+      "hashId": "opensource",
+      "iconType": "code"
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "subtitle": "Direct inbox, professional profiles, and availability.",
+      "to": "/#contact",
+      "hashId": "contact",
+      "iconType": "mail"
+    }
+  ]
+}

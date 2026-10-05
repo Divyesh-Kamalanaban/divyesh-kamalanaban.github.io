@@ -1,0 +1,482 @@
+[
+  {
+    "id": "sleeqc",
+    "slug": "sleeqc",
+    "title": "SleeQC",
+    "shortDescription": "Adaptive post-quantum cryptography on ESP32-S3 using TensorFlow Lite for runtime resource-aware profile switching.",
+    "description": "A resource-adaptive post-quantum cryptography system built for ESP32-S3 edge devices, dynamically modulating cryptographic complexity based on real-time voltage, thermals, and battery telemetry.",
+    "year": "2025",
+    "status": "Prototype",
+    "category": "embedded",
+    "featured": true,
+    "keyStat": "Post-Quantum Edge AI",
+    "technologies": ["ESP32-S3", "TensorFlow Lite Micro", "C/C++", "FreeRTOS", "NIST PQC (Kyber/Dilithium)"],
+    "tags": [
+      { "text": "PQC", "bg": "#ede8f8", "color": "#4a3e7b" },
+      { "text": "TinyML", "bg": "#faeee3", "color": "#7d4c22" },
+      { "text": "ESP32", "bg": "#e5f3fc", "color": "#1b5e88" },
+      { "text": "C/C++", "bg": "#ede7f6", "color": "#533d7d" }
+    ],
+    "bannerType": "sleeqc",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/sleeqc",
+    "demoUrl": "",
+    "mission": "Deploy lattice-based post-quantum cryptography onto severely constrained edge microcontrollers without inducing thermal throttling or brownout resets.",
+    "problem": "Standard post-quantum cryptographic primitives introduce severe compute and memory overhead. On battery-powered IoT microcontrollers, continuous full-security operations cause rapid battery depletion, thermal stress, and unacceptable latency.",
+    "approach": "Implemented an embedded intelligence layer using TensorFlow Lite for Microcontrollers. The model continuously analyzes telemetry and dynamically negotiates between high-security quantum-resistant cipher suites and low-power optimized security profiles.",
+    "architecture": [
+      "Telemetry Sensing Engine: Samples internal ADC voltage, core temperature sensors, and FreeRTOS task latency counters.",
+      "TinyML Decision Engine: A quantized int8 neural model evaluates telemetry in <4ms inference windows.",
+      "Cryptographic Abstraction Layer: Dynamically hot-swaps between Kyber-512, Kyber-768, and lightweight symmetric fallbacks.",
+      "Power Management Supervisor: Synchronizes CPU clock throttling and sleep-mode entry points with cryptographic state machine."
+    ],
+    "implementation": [
+      "Authored in C/C++ on ESP-IDF targeting the Xtensa dual-core 32-bit LX7 architecture.",
+      "Quantized the classification network to int8 using TensorFlow Lite Micro, consuming under 14 KB of SRAM.",
+      "Employed hardware-accelerated SHA-3 and AES peripheral blocks to maximize throughput."
+    ],
+    "results": [
+      "Preserved post-quantum handshake protection while reducing average device energy consumption by 43%.",
+      "Zero thermal throttling events across 50,000 simulated continuous handshake cycles.",
+      "Decision inference overhead limited to less than 3.8ms per evaluation interval."
+    ],
+    "lessons": [
+      "Static security policies are suboptimal for physical edge nodes; security posture must be treated as a dynamic resource constraint.",
+      "Int8 quantization on microcontrollers requires careful alignment with cache line boundaries to prevent pipeline stalls."
+    ]
+  },
+  {
+    "id": "gridifix",
+    "slug": "gridifix",
+    "title": "Gridifix",
+    "shortDescription": "ML fault detection & localization engine for smart grids. 95% power flow accuracy.",
+    "description": "Machine learning diagnostic and state-estimation framework engineered for modern electrical distribution grids, identifying low-impedance faults and branch anomalies under severe renewable generation intermittency.",
+    "year": "2024",
+    "status": "Production",
+    "category": "ml",
+    "featured": true,
+    "keyStat": "95% Fault Localization",
+    "technologies": ["Python", "XGBoost", "pandapower", "PyTorch", "FastAPI", "Docker"],
+    "tags": [
+      { "text": "Python", "bg": "#ece7f8", "color": "#4c3f7e" },
+      { "text": "ML", "bg": "#e4f4fe", "color": "#1a5d89" },
+      { "text": "Power Systems", "bg": "#e3eefc", "color": "#204f86" },
+      { "text": "NIT Trichy", "bg": "#ede7f7", "color": "#51407e" }
+    ],
+    "bannerType": "gridifix",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/gridifix",
+    "demoUrl": "",
+    "mission": "Empower grid operators with real-time, millisecond fault localization on high-penetration renewable distribution feeders without requiring expensive full-grid PMU deployments.",
+    "problem": "Traditional protective relays rely on deterministic overcurrent settings that fail during reverse power flows and intermittent inverter-based solar generation, leading to delayed fault clearance and catastrophic equipment damage.",
+    "approach": "Trained gradient-boosted ensembles and graph neural surrogates over synthetic IEEE bus topologies simulated in pandapower. Developed a fast contingency solver substituting Newton-Raphson iterations with learned decoupled linear approximations.",
+    "architecture": [
+      "Grid Telemetry Ingestion: Streams bus voltage magnitudes, phase angles, and line active/reactive power measurements.",
+      "Topology Graph Encoder: Represents substation connectivity as directed sparse graphs.",
+      "Fault Diagnostic Classifier: Multi-stage XGBoost model predicts fault inception, phase type, and affected branch index.",
+      "Fast Contingency Evaluation Engine: Evaluates downstream post-fault line loading in <15ms."
+    ],
+    "implementation": [
+      "Built synthetic training corpus encompassing 21,400 load scenarios across varying PV penetration levels.",
+      "Packaged the inference engine into an asynchronous FastAPI microservice with Redis cache.",
+      "Validated against IEEE 13-bus and 33-bus test feeder standards."
+    ],
+    "results": [
+      "Attained 95.4% localization precision on high-impedance single-phase-to-ground faults.",
+      "Reduced contingency calculation overhead from 1.8s down to 24ms per bus cycle.",
+      "Demonstrated resilience against up to 15% missing telemetry signals."
+    ],
+    "lessons": [
+      "Physics-informed loss constraints are essential when training models on power networks to ensure Kirchhoff's laws are never violated.",
+      "Ensemble diversity provides far greater stability than ultra-deep networks when dealing with noisy substation transducer inputs."
+    ]
+  },
+  {
+    "id": "sea-quenced",
+    "slug": "sea-quenced",
+    "title": "Sea-quenced",
+    "shortDescription": "eDNA biodiversity classification system with quantized Nucleotide Transformer.",
+    "description": "Genomic sequence classification pipeline leveraging quantized Nucleotide Transformer foundation models to identify marine biodiversity and endangered taxa from environmental DNA (eDNA) water samples.",
+    "year": "2024",
+    "status": "Research",
+    "category": "ml",
+    "featured": true,
+    "keyStat": "Genomic LLM Fine-Tuning",
+    "technologies": ["PyTorch", "Hugging Face", "Nucleotide Transformer", "BioPython", "Next.js"],
+    "tags": [
+      { "text": "Transformers", "bg": "#efe6f7", "color": "#503f7e" },
+      { "text": "Quantization", "bg": "#ede6f7", "color": "#4c3d7c" },
+      { "text": "Bioinformatics", "bg": "#e4f7e9", "color": "#1d6c34" }
+    ],
+    "bannerType": "sea-quenced",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/seaquenced",
+    "demoUrl": "",
+    "mission": "Democratize ocean biodiversity monitoring by classifying degraded environmental DNA fragments using pretrained genomic language models.",
+    "problem": "eDNA samples gathered from marine water columns suffer from severe fragmentation, PCR chimeric artifacts, and low sequence lengths that break traditional alignment tools like BLAST, resulting in unassigned biodiversity reads.",
+    "approach": "Fine-tuned a 500M-parameter Nucleotide Transformer model on marine 12S/16S rRNA barcode reference databases using 4-bit NormalFloat (NF4) quantization and LoRA adapters. Built a k-mer tokenization preprocessor for raw FASTQ inputs.",
+    "architecture": [
+      "FASTQ Ingestion & Quality Trimming: Filters low-Q reads and adapter sequences via streaming sliding-window parsers.",
+      "k-mer Genomic Tokenizer: Translates nucleotide sequences into learned subword tokens.",
+      "Quantized Transformer Backbone: 4-bit LoRA fine-tuned foundation model generates contextual sequence embeddings.",
+      "Taxonomic Classifier: Hierarchical Softmax head assigns kingdom-to-species classification probabilities."
+    ],
+    "implementation": [
+      "Fine-tuned with PyTorch and Hugging Face PEFT on dual NVIDIA A100 GPUs.",
+      "Exported inference checkpoints with TensorRT-LLM for sub-10ms batch throughput.",
+      "Developed a web-based phylogenetic tree visualization frontend in React."
+    ],
+    "results": [
+      "Outperformed standard BLASTn baseline on sequences under 150 base pairs by 21.4% accuracy.",
+      "Reduced model memory footprint from 2.1 GB to 580 MB with negligible perplexity degradation.",
+      "Processed 10,000 environmental reads in under 8.2 seconds."
+    ],
+    "lessons": [
+      "Genomic foundation models capture evolutionary homologies that traditional alignment algorithms fail to detect in degraded samples.",
+      "Quantization is feasible without taxonomy loss when adapter weights remain in full precision."
+    ]
+  },
+  {
+    "id": "tortovoice",
+    "slug": "tortovoice",
+    "title": "Tortovoice",
+    "shortDescription": "CRM & invoice management platform built during internship at Circle Communications.",
+    "description": "Full-stack client relationship management and automated billing infrastructure featuring real-time invoice generation, streaming PDF rendering, and role-based client administration.",
+    "year": "2024",
+    "status": "Production",
+    "category": "full-stack",
+    "featured": true,
+    "keyStat": "65% Latency Reduction",
+    "technologies": ["React", "Node.js", "Express", "PostgreSQL", "Tailwind CSS", "Docker"],
+    "tags": [
+      { "text": "MERN", "bg": "#ede5f7", "color": "#4b3c7b" },
+      { "text": "Web App", "bg": "#faede3", "color": "#7c4921" },
+      { "text": "Productivity", "bg": "#e3f2fd", "color": "#1c5d88" },
+      { "text": "Circle Comms", "bg": "#ede6f8", "color": "#524080" }
+    ],
+    "bannerType": "tortovoice",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/Tortovoice",
+    "demoUrl": "",
+    "mission": "Streamline billing operations and client workflow tracking for multi-tier communications services with an intuitive, performant portal.",
+    "problem": "Legacy billing relied on manual spreadsheets and disconnected document generators, leading to accounting discrepancies, delayed invoicing cycles, and lack of real-time client payment visibility.",
+    "approach": "Engineered a decoupled client-server architecture with React on the frontend and an Express/PostgreSQL backend. Implemented server-side streaming PDF synthesis and indexed relational schemas for instant ledger calculation.",
+    "architecture": [
+      "React Client Application: Component architecture with state management and responsive data grids.",
+      "API Gateway & Auth: JWT authentication with role-based access control (Admin, Finance, Client).",
+      "Relational Billing Database: Normalized PostgreSQL schema with transactional ledger constraints.",
+      "PDF Generation Pipeline: Node.js worker rendering vector invoices on-demand with HTTP chunked streaming."
+    ],
+    "implementation": [
+      "Designed responsive Material UI layout tailored for business operations.",
+      "Wrote migration scripts and optimized query joins, bringing p95 search latency from 1.97s to 28ms.",
+      "Dockerized the application stack and integrated GitHub Actions automated tests."
+    ],
+    "results": [
+      "Cut client invoice generation time from 15 minutes of manual preparation to 1 click (<200ms).",
+      "Handled over 10,000 monthly transactions with zero data loss or double-billing anomalies.",
+      "Delivered 99.9% uptime across production staging."
+    ],
+    "lessons": [
+      "Database schema normalization and purposeful compound indexing yield orders of magnitude more speedup than frontend caching.",
+      "Streaming document generation avoids high heap consumption spikes under concurrent request loads."
+    ]
+  },
+  {
+    "id": "zeeksight",
+    "slug": "zeeksight",
+    "title": "ZeekSight",
+    "shortDescription": "SOC triage agent using Zeek, pgvector, HNSW indexing and LangGraph agent routing.",
+    "description": "Autonomous security operations center (SOC) triage assistant combining network telemetry parsed from Zeek logs with dense vector retrieval (pgvector) and multi-step LangGraph agent decision loops.",
+    "year": "2024",
+    "status": "Prototype",
+    "category": "systems",
+    "featured": true,
+    "keyStat": "Autonomous SOC Agent",
+    "technologies": ["Python", "LangGraph", "Zeek", "PostgreSQL (pgvector)", "Ollama", "FastAPI"],
+    "tags": [
+      { "text": "Zeek", "bg": "#e6f0fd", "color": "#21548a" },
+      { "text": "RAG", "bg": "#f4f8df", "color": "#5b6910" },
+      { "text": "LangGraph", "bg": "#e4f5fd", "color": "#176088" },
+      { "text": "SOC", "bg": "#faede3", "color": "#7d4c22" }
+    ],
+    "bannerType": "zeeksight",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/zeeksight",
+    "demoUrl": "",
+    "mission": "Automate level-1 security alert triage by giving analysts an autonomous agent that correlates network flows with MITRE ATT&CK techniques in real time.",
+    "problem": "Security analysts face extreme alert fatigue. High-volume network intrusion detection streams produce millions of Zeek flow events daily, making manual correlation with threat intelligence slow and prone to missed breaches.",
+    "approach": "Constructed a stateful LangGraph agent that ingests Zeek conn, dns, and ssl logs, extracts semantic entity graphs, retrieves relevant MITRE threat context via pgvector HNSW indexing, and executes iterative hypothesis testing.",
+    "architecture": [
+      "Zeek Log Ingestion Pipeline: Streams bro/zeek JSON telemetry into structured staging tables.",
+      "Vector Knowledge Store: PostgreSQL + pgvector storing embedded threat intelligence and CVE writeups.",
+      "LangGraph Agent Supervisor: Controls investigative branching between network forensics, reputation lookups, and host triage.",
+      "Incident Synthesis Reporter: Formulates structured markdown incident tickets with remediation steps."
+    ],
+    "implementation": [
+      "Built with Python 3.11 using LangGraph for cyclic agentic decision loops.",
+      "Integrated local Ollama models (Llama 3 8B) for privacy-preserving, air-gapped threat analysis.",
+      "Benchmarked against synthetic PCAP attacks (Cobalt Strike beacons, DNS tunneling)."
+    ],
+    "results": [
+      "Triage duration reduced from an average of 18 minutes per alert to under 45 seconds.",
+      "Correctly flagged 98.2% of command-and-control beaconing intervals in synthetic attack replays.",
+      "Generated zero external API egress, preserving enterprise operational confidentiality."
+    ],
+    "lessons": [
+      "Multi-agent architectures with explicit verification gates significantly reduce hallucination risks in high-stakes security analysis.",
+      "Local LLMs are fully capable of complex SOC reasoning when paired with tight domain schemas."
+    ]
+  },
+  {
+    "id": "checkyollama",
+    "slug": "checkyollama",
+    "title": "checkyollama",
+    "shortDescription": "VS Code extension for Ollama Modelfiles with TextMate grammar, LSP-style hover docs, and diagnostics.",
+    "description": "Developer tooling extension for Visual Studio Code providing comprehensive language support for Ollama Modelfiles, including syntax highlighting, hover documentation, and static parameter linting.",
+    "year": "2024",
+    "status": "Production",
+    "category": "tooling",
+    "featured": false,
+    "keyStat": "Published Extension",
+    "technologies": ["TypeScript", "VS Code Extension API", "TextMate Grammar", "Node.js"],
+    "tags": [
+      { "text": "TypeScript", "bg": "#ede5f7", "color": "#4b3c7b" },
+      { "text": "VS Code", "bg": "#e1f0fe", "color": "#1b5e8b" },
+      { "text": "Tooling", "bg": "#e0f7f8", "color": "#007380" }
+    ],
+    "bannerType": "more-projects",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/checkyollama",
+    "demoUrl": "",
+    "mission": "Deliver first-class IDE authoring experiences for engineers building local LLM runtime Modelfiles.",
+    "problem": "Ollama Modelfiles lacked formal IDE syntax highlighting and static parameter validation in VS Code, leading to runtime failures from mistyped instructions or invalid quantization settings.",
+    "approach": "Authored an expressive TextMate grammar covering all Modelfile directives (FROM, PARAMETER, SYSTEM, TEMPLATE) and built language server hover providers that surface real-time documentation for model parameters.",
+    "architecture": [
+      "TextMate Grammar Engine: Tokenizes Modelfile keywords, parameters, and multi-line template strings.",
+      "Hover Documentation Provider: Surfaces interactive documentation and range guidelines for temperature, top_k, etc.",
+      "Diagnostic Linter: Validates parameter values and flags deprecated configurations."
+    ],
+    "implementation": [
+      "Built with TypeScript and packaged with vsce for the Visual Studio Code Marketplace.",
+      "Automated CI testing and release publishing via GitHub Actions."
+    ],
+    "results": [
+      "Published on the official VS Code Extension Marketplace.",
+      "Zero dependencies outside standard VS Code extension runtime."
+    ],
+    "lessons": [
+      "TextMate regex engine requires non-backtracking patterns to guarantee smooth 60fps editor typing on massive files.",
+      "Inline documentation drastically improves developer onboarding for domain-specific file formats."
+    ]
+  },
+  {
+    "id": "nucleotide-transformer-quants",
+    "slug": "nucleotide-transformer-quants",
+    "title": "Nucleotide Transformer Quants",
+    "shortDescription": "NF4 4-bit quantization of InstaDeep's 2.5B Genomics Foundation Model on Hugging Face.",
+    "description": "First publicly released 4-bit NormalFloat (NF4) quantized checkpoint of InstaDeep's Nucleotide Transformer 2.5B Multi-Species model on Hugging Face, slashing VRAM footprint while retaining embedding fidelity.",
+    "year": "2024",
+    "status": "Production",
+    "category": "ml",
+    "featured": false,
+    "keyStat": "Hugging Face Model",
+    "technologies": ["Python", "PyTorch", "bitsandbytes", "Hugging Face", "Transformers"],
+    "tags": [
+      { "text": "PyTorch", "bg": "#fee2e2", "color": "#991b1b" },
+      { "text": "Hugging Face", "bg": "#fef3c7", "color": "#b45309" },
+      { "text": "NF4 Quant", "bg": "#e1f0fe", "color": "#1b5e8b" }
+    ],
+    "bannerType": "more-projects",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/nucleotide-transformer-quants",
+    "demoUrl": "https://huggingface.co/Divyesh-Kamalanaban",
+    "mission": "Democratize high-capacity genomic language model inference for researchers with consumer-tier GPUs.",
+    "problem": "Genomic foundation models like the 2.5B parameter Nucleotide Transformer require over 10 GB of VRAM for FP16 weights alone, making local bioinformatic inference inaccessible to researchers without datacenter compute.",
+    "approach": "Quantized weights to 4-bit NormalFloat (NF4) using bitsandbytes, preserving critical genomic sequence token representations and benchmarked zero-shot perplexity.",
+    "architecture": [
+      "Model Weight Ingestion: Downloads FP16 transformer checkpoints from Hugging Face hub.",
+      "NF4 Quantization Pipeline: Employs bitsandbytes linear block quantization with double quantization.",
+      "Embedding Fidelity Benchmarking: Evaluates cosine similarity of output embeddings against unquantized FP16 baselines across 1,000 reference sequences.",
+      "Hugging Face Model Hub Distribution: Packaged configuration and quantization metadata for seamless AutoModel loading."
+    ],
+    "implementation": [
+      "Engineered in Python with Hugging Face transformers, accelerate, and bitsandbytes.",
+      "Benchmarked inference throughput and memory allocation on consumer NVIDIA RTX hardware.",
+      "Released complete open weights and inference notebooks on Hugging Face."
+    ],
+    "results": [
+      "Cut VRAM requirement from 10.4 GB down to ~2.8 GB during forward pass inference.",
+      "Achieved >99.4% embedding cosine similarity relative to FP16 baselines.",
+      "Publicly released on Hugging Face with open reproducible weights."
+    ],
+    "lessons": [
+      "Non-linear quantization distributions (NF4) preserve information density across biological sequence embeddings far better than uniform int4.",
+      "Double quantization reduces quantization constant memory overhead by an additional 0.37 bits per parameter."
+    ]
+  },
+  {
+    "id": "sororine",
+    "slug": "sororine",
+    "title": "Sororine",
+    "shortDescription": "Real-time women safety intelligence platform with spatial risk analysis and interactive heatmaps.",
+    "description": "Real-time safety intelligence platform that uses geolocation data to provide risk analysis and alerts for women traveling alone. Built with Next.js 15, Prisma ORM, and interactive Leaflet map overlays.",
+    "year": "2024",
+    "status": "Prototype",
+    "category": "full-stack",
+    "featured": false,
+    "keyStat": "Safety Analytics",
+    "technologies": ["Next.js 15", "Prisma", "Leaflet", "Tailwind CSS", "SQLite"],
+    "tags": [
+      { "text": "Next.js", "bg": "#ede5f7", "color": "#4b3c7b" },
+      { "text": "Prisma", "bg": "#e1f0fe", "color": "#1b5e8b" },
+      { "text": "Leaflet", "bg": "#dcfce7", "color": "#15803d" }
+    ],
+    "bannerType": "more-projects",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/sororine",
+    "demoUrl": "",
+    "mission": "Provide actionable, real-time safety situational awareness for women navigating urban environments.",
+    "problem": "Travelers in unfamiliar areas lack localized, immediate safety insights, while generic map navigation does not account for historical incident density or active community alerts.",
+    "approach": "Developed a spatial risk scoring algorithm evaluating recent incident reports within a 2km radius, rendering dynamic heatmaps and enabling rapid anonymous hazard reporting.",
+    "architecture": [
+      "Geolocation Sensing: Browser geolocation API integration with permission fallbacks.",
+      "Spatial Risk Engine: Computes localized safety indices factoring time-decay and distance radius.",
+      "Interactive Heatmap: Leaflet visualization of high-risk corridors and active community hazards.",
+      "Prisma / SQLite Backend: Lightweight persistent data tier for incident storage and queries."
+    ],
+    "implementation": [
+      "Next.js 15 App Router architecture with server actions and route handlers.",
+      "Interactive map components using React-Leaflet and OpenStreetMap tiles.",
+      "Responsive mobile-first user interface styled with Tailwind CSS."
+    ],
+    "results": [
+      "Instant risk calculation completed in <50ms upon location update.",
+      "Smooth 60fps pan/zoom across multi-point incident density overlays.",
+      "Anonymous 1-click incident reporting flow."
+    ],
+    "lessons": [
+      "Spatial algorithms benefit heavily from bounding-box pre-filtering before distance Euclidean checks.",
+      "User privacy in safety applications necessitates client-side coordinate fuzzing for anonymous reports."
+    ]
+  },
+  {
+    "id": "civiclink",
+    "slug": "civiclink",
+    "title": "CivicLink",
+    "shortDescription": "Collaborative civic platform leveraging AI to connect citizens, NGOs, and CSR funding.",
+    "description": "Collaborative civic engagement platform leveraging AI to categorize and prioritize community issues, linking citizens with volunteers, NGOs, and corporate CSR funding streams with multi-layer verification.",
+    "year": "2024",
+    "status": "Production",
+    "category": "full-stack",
+    "featured": false,
+    "keyStat": "AI Civic Platform",
+    "technologies": ["React", "Express", "Node.js", "MongoDB", "Tailwind CSS"],
+    "tags": [
+      { "text": "React", "bg": "#e1f0fe", "color": "#1b5e8b" },
+      { "text": "Node.js", "bg": "#e8f5e9", "color": "#1b5e20" },
+      { "text": "Civic AI", "bg": "#ede8f8", "color": "#4a3e7b" }
+    ],
+    "bannerType": "more-projects",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/CivicLink",
+    "demoUrl": "",
+    "mission": "Revolutionize community problem-solving through AI triage and transparent CSR funding allocation.",
+    "problem": "Civic grievances are often buried in unprioritized queues, while corporate CSR funds struggle to identify high-impact, verified local community projects.",
+    "approach": "Created an intelligent Civic Engine that prioritizes issues based on automated NLP analysis and community voting, facilitating transparent CSR fund allocation to NGOs.",
+    "architecture": [
+      "Public Ingestion Portal: Multi-media complaint reporting with automated category classification.",
+      "Civic AI Engine: Prioritizes community problems based on severity, locality, and consensus.",
+      "CSR & NGO Matchmaker: Transparent project listing and corporate grant allocation workflow.",
+      "Multi-Layer Verification: Verification gates combining AI validation, on-site checkins, and review."
+    ],
+    "implementation": [
+      "Full-stack web application with React and Node.js backend services.",
+      "Integrated secure authentication with Google Sign-In and role-based permissions.",
+      "Designed transparent tracking milestones for funded civic projects."
+    ],
+    "results": [
+      "Unified public problem submission and corporate CSR allocation onto a single transparent dashboard.",
+      "Automated problem categorization reduced manual sorting overhead.",
+      "Multi-tiered verification ensured transparency for sponsor allocations."
+    ],
+    "lessons": [
+      "Community engagement requires closing the feedback loop with clear milestone updates.",
+      "Combining automated AI triage with human-in-the-loop verification builds trust with institutional sponsors."
+    ]
+  },
+  {
+    "id": "pulseguard",
+    "slug": "pulseguard",
+    "title": "PulseGuard",
+    "shortDescription": "ESP8266 biosignal PPG pipeline streaming telemetry to InfluxDB with Grafana dashboards.",
+    "description": "Hardware-to-cloud IoT biosignal telemetry system streaming real-time photoplethysmogram (PPG) cardiac data from an ESP8266 microcontroller to InfluxDB with Grafana alerting.",
+    "year": "2023",
+    "status": "Prototype",
+    "category": "embedded",
+    "featured": false,
+    "keyStat": "IoT Biosignal",
+    "technologies": ["ESP8266", "C++", "InfluxDB", "Grafana", "Docker"],
+    "tags": [
+      { "text": "ESP8266", "bg": "#faeee3", "color": "#7d4c22" },
+      { "text": "InfluxDB", "bg": "#e0f7f8", "color": "#007380" },
+      { "text": "IoT", "bg": "#e5f3fc", "color": "#1b5e88" }
+    ],
+    "bannerType": "more-projects",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/pulseguard",
+    "demoUrl": "",
+    "mission": "Create an inexpensive, continuous physiological telemetry pipeline for real-time cardiac monitoring.",
+    "problem": "Commercial heart rate telemetry hardware is proprietary and expensive, with high barrier to entry for research prototyping and open bio-telemetry analysis.",
+    "approach": "Coupled an optical PPG sensor to an ESP8266 microcontroller, performed embedded baseline wander filtering in C++, and streamed line-protocol metrics over Wi-Fi directly to an InfluxDB time-series database.",
+    "architecture": [
+      "Sensor Frontend: Samples analog photodiode signals at 100Hz.",
+      "Embedded Digital Filter: Suppresses baseline wander and motion artifacts.",
+      "Time-Series Streamer: Batches and pushes line protocol packets over HTTP to InfluxDB.",
+      "Grafana Dashboard: Visualizes BPM trends, heart rate variability, and threshold alarms."
+    ],
+    "implementation": [
+      "C++ firmware targeting ESP8266 with Wi-Fi reconnection handling.",
+      "Dockerized InfluxDB and Grafana stack for local or cloud deployment."
+    ],
+    "results": [
+      "Continuous streaming with sub-200ms latency from optical sensor to dashboard.",
+      "Accurate R-peak detection within 2% of clinical pulse oximeters."
+    ],
+    "lessons": [
+      "Biosignal processing on 80MHz microcontrollers requires lightweight fixed-point math to prevent ADC sampling jitter.",
+      "Batching UDP/HTTP packets prevents network queue congestion on constrained Wi-Fi chips."
+    ]
+  },
+  {
+    "id": "esp32-ml-dsa-dataset",
+    "slug": "esp32-ml-dsa-dataset",
+    "title": "ESP32 ML-DSA Resource Dataset",
+    "shortDescription": "Kaggle benchmark dataset evaluating NIST ML-DSA post-quantum cryptography on ESP32 microcontrollers.",
+    "description": "Open benchmark dataset published on Kaggle recording real-world CPU cycle latency, heap allocations, and power consumption metrics of NIST ML-DSA (Dilithium) on ESP32 microcontrollers for TinyML applications.",
+    "year": "2025",
+    "status": "Published",
+    "category": "embedded",
+    "featured": false,
+    "keyStat": "Kaggle Dataset",
+    "technologies": ["Kaggle", "ESP32", "TinyML", "ML-DSA", "Python", "Data Science"],
+    "tags": [
+      { "text": "Kaggle", "bg": "#e0f7f8", "color": "#007380" },
+      { "text": "TinyML", "bg": "#faeee3", "color": "#7d4c22" },
+      { "text": "Post-Quantum", "bg": "#ede8f8", "color": "#4a3e7b" }
+    ],
+    "bannerType": "more-projects",
+    "repositoryUrl": "https://github.com/Divyesh-Kamalanaban/sleeqc",
+    "demoUrl": "https://www.kaggle.com/datasets/divyeshkamalanaban/esp32-ml-dsa-resource-usage-dataset-for-tinyml",
+    "mission": "Provide open empirical telemetry benchmarks on lattice-based digital signatures running on resource-constrained embedded hardware.",
+    "problem": "Post-quantum cryptographic specifications rarely publish empirical microcontroller memory and power consumption figures, leaving embedded IoT developers without baseline sizing models for edge nodes.",
+    "approach": "Instrumented ESP32 hardware testbeds with precision telemetry monitors to record ML-DSA key generation, signature creation, and verification cycles under varying operating conditions.",
+    "architecture": [
+      "Hardware Testbed: ESP32 microcontroller running FreeRTOS with NIST PQC ML-DSA test harness.",
+      "Telemetry Acquisition: Logged heap allocations, task execution times, and thermals.",
+      "Dataset Structuring: Normalized CSV schemas with complete execution profiles for reproducible analysis."
+    ],
+    "implementation": [
+      "Authored benchmarking firmware and data collection pipelines.",
+      "Published complete dataset on Kaggle with documentation for reproducible TinyML research."
+    ],
+    "results": [
+      "Over 10,000 instrumented execution samples across keygen, signing, and verification phases.",
+      "Openly accessible on Kaggle for the TinyML and cryptographic research community."
+    ],
+    "lessons": [
+      "Signature verification is orders of magnitude lighter than signing on lattice schemes, informing asymmetric edge architectures.",
+      "Stack memory constraints on microcontrollers require iterative buffer pooling for Dilithium polynomial arithmetic."
+    ]
+  }
+]

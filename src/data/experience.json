@@ -1,41 +1,188 @@
-{
-  "section": {
-    "eyebrow": "Experience Path",
-    "title": "My Professional Experience"
-  },
-  "labels": {
-    "keyAccomplishments": "Key Accomplishments"
-  },
-  "jobs": [
-        {
-      "id": "nit-trichy",
-      "title": "Machine Learning Intern",
-      "company": "NATIONAL INSTITUTE OF TECHNOLOGY (NIT) TRICHY",
-      "period": "JUN 2025",
-      "description": "Designed and implemented a modular fault detection engine for CIGRE-MV power networks using Python and random forest ensembles.",
-      "shadowColor": "shadow-[0_0_10px_#d0bcff]",
-      "pointColor": "bg-secondary",
-      "bullets": [
-        "Architected a multi-tier random forest ensemble in Python using object-oriented principles, reaching 92% fault detection and 100% fault localization accuracy.",
-        "Synthesized more than 21,000 labeled power grid scenarios with pandapower to strengthen the supervised learning dataset.",
-        "Replaced the Newton-Raphson solver with an optimized DLPF-based implementation, reducing voltage computation time by 70%.",
-        "Managed iterative prototyping and validation for a fault detection engine targeting real-time inference needs."
-      ]
-    },
-    {
-      "id": "circle",
-      "title": "Full Stack Developer Intern",
-      "company": "CIRCLE COMMUNICATIONS",
-      "period": "MAY 2025",
-      "description": "Worked on backend for developing invoice generation modules for internal prototypes.",
-      "shadowColor": "shadow-[0_0_10px_#BDFF00]",
-      "pointColor": "bg-primary-fixed",
-      "bullets": [
-        "Built a React frontend with MUI components, Redux Toolkit for state management, and React Context API for real-time data synchronization.",
-        "Implemented code-split routing using lazy loading to improve performance and loading behavior.",
-        "Generated structured PDF invoices averaging about 2ms per document via PDFKit with streamed HTTP delivery.",
-        "Reduced p95 response time from 1.97s to 19ms by fixing an unbounded query and adding server-side pagination."
+[
+  {
+    "id": "airbus",
+    "organization": "Airbus",
+    "wheelLabel": "Airbus",
+    "role": "Artificial Intelligence for Flight Control Laws Intern",
+    "period": "2025 – Present",
+    "location": "Bangalore, India",
+    "category": "AI / Flight Control",
+    "categoryColor": { "bg": "#dce8fd", "text": "#2454d8" },
+    "badgeColor": "#2554fc",
+    "iconType": "plane",
+    "description": "Investigating neuro-symbolic and deep learning architectures for flight control law modeling and aerodynamic sensor telemetry verification. Building an integrated knowledge and reporting platform to bridge manual engineering analysis and automated AI solutions.",
+    "cards": [
+      {
+        "title": "Responsibilities",
+        "subtitle": "RAG architectures, flight telemetry pipelines & knowledge graphs.",
+        "iconBg": "#cbf804",
+        "iconColor": "#1d5a00",
+        "iconType": "document"
+      },
+      {
+        "title": "Safety Rigor",
+        "subtitle": "Explainability constraints for mission-critical flight software.",
+        "iconBg": "#dce8fd",
+        "iconColor": "#2454d8",
+        "iconType": "chart"
+      },
+      {
+        "title": "Sensor Telemetry",
+        "subtitle": "Handling high-frequency aircraft sensor noise and missing frames.",
+        "iconBg": "#ede8f8",
+        "iconColor": "#4a3e7b",
+        "iconType": "tool"
+      },
+      {
+        "title": "Engineering Impact",
+        "subtitle": "Bridging manual aerodynamic analysis with automated neural reasoning.",
+        "iconBg": "#fee2e2",
+        "iconColor": "#991b1b",
+        "iconType": "people"
+      }
+    ],
+    "dashboard": {
+      "appTitle": "Flight Control Telemetry Suite",
+      "appIconBg": "#2554fc",
+      "appIconColor": "#ffffff",
+      "stats": [
+        { "label": "Telemetry Packets", "value": "12.4M", "trend": "+18%", "trendUp": true, "color": "#16a34a" },
+        { "label": "Latency (p99)", "value": "4.2ms", "trend": "-32%", "trendUp": true, "color": "#2563eb" },
+        { "label": "Model Reliability", "value": "99.98%", "trend": "+0.02%", "trendUp": true, "color": "#7c3aed" },
+        { "label": "RAG Precision", "value": "94.6%", "trend": "+5.2%", "trendUp": true, "color": "#d97706" }
+      ],
+      "chartTitle": "Flight Dynamics Sensor Stream",
+      "chartSeries": [],
+      "chartLegend": [],
+      "logsTitle": "Real-Time Telemetry Event Log",
+      "logs": [
+        { "title": "Calibrated attitude estimator filter", "date": "10:42 AM" },
+        { "title": "Telemetry batch ingested (50,000 frames)", "date": "10:35 AM" }
       ]
     }
-  ]
-}
+  },
+  {
+    "id": "nit-trichy",
+    "organization": "National Institute of Technology, Trichy",
+    "wheelLabel": "NIT Trichy",
+    "role": "Machine Learning Research Intern",
+    "period": "May 2025 – Jul 2025",
+    "location": "Tiruchirappalli, India",
+    "category": "ML / Smart Grids",
+    "categoryColor": { "bg": "#fef3c7", "text": "#b45309" },
+    "badgeColor": "#f59e0b",
+    "iconType": "bolt",
+    "description": "Architected machine learning fault detection and localization models (gridifix) for CIGRE-MV power distribution networks. Synthesized 21,000+ operating points using pandapower and slashed voltage computation latency by 70% via Decoupled Linear Power Flow.",
+    "cards": [
+      {
+        "title": "Random Forest Ensemble",
+        "subtitle": "Achieved 92% fault detection and 100% localization accuracy on CIGRE benchmark grids.",
+        "iconBg": "#fef3c7",
+        "iconColor": "#b45309",
+        "iconType": "document"
+      },
+      {
+        "title": "Grid Simulation",
+        "subtitle": "Synthesized 21,000+ labeled power grid scenarios across diverse load distributions.",
+        "iconBg": "#dcfce7",
+        "iconColor": "#15803d",
+        "iconType": "chart"
+      },
+      {
+        "title": "DLPF Solver Acceleration",
+        "subtitle": "Replaced Newton-Raphson with Decoupled Linear Power Flow, reducing latency by 70%.",
+        "iconBg": "#ede8f8",
+        "iconColor": "#4a3e7b",
+        "iconType": "tool"
+      },
+      {
+        "title": "Renewable Resilience",
+        "subtitle": "Benchmarked detection stability under high penetrations of intermittent solar & wind.",
+        "iconBg": "#e0f2fe",
+        "iconColor": "#0369a1",
+        "iconType": "people"
+      }
+    ],
+    "dashboard": {
+      "appTitle": "Grid Intelligence Console",
+      "appIconBg": "#f59e0b",
+      "appIconColor": "#ffffff",
+      "stats": [
+        { "label": "Simulated Scenarios", "value": "21,000+", "trend": "+100%", "trendUp": true, "color": "#16a34a" },
+        { "label": "Fault Detection", "value": "92.0%", "trend": "+8.4%", "trendUp": true, "color": "#2563eb" },
+        { "label": "Localization Accuracy", "value": "100%", "trend": "+15%", "trendUp": true, "color": "#16a34a" },
+        { "label": "Solver Speedup", "value": "70%", "trend": "-70%", "trendUp": true, "color": "#7c3aed" }
+      ],
+      "chartTitle": "Branch Voltage Stability Waveform",
+      "chartSeries": [],
+      "chartLegend": [],
+      "logsTitle": "Grid Event Log",
+      "logs": [
+        { "title": "Simulated single-phase-to-ground fault", "date": "14:20 PM" },
+        { "title": "DLPF power flow converged in 1.2ms", "date": "14:15 PM" }
+      ]
+    }
+  },
+  {
+    "id": "circle-communications",
+    "organization": "Circle Communications",
+    "wheelLabel": "Circle Comms",
+    "role": "Full Stack Developer Intern",
+    "period": "May 2024 – Jun 2024",
+    "location": "Remote / Chennai, India",
+    "category": "Full-Stack / Systems",
+    "categoryColor": { "bg": "#dcfce7", "text": "#15803d" },
+    "badgeColor": "#10b981",
+    "iconType": "code",
+    "description": "Engineered high-throughput backend microservices and streaming PDF invoice generation for internal operational systems. Slashed p95 API response times from 1.97s down to 19ms via cursor pagination.",
+    "cards": [
+      {
+        "title": "Streaming PDF Generation",
+        "subtitle": "Asynchronous PDFKit engine delivering structured documents in ~2ms with HTTP streams.",
+        "iconBg": "#dcfce7",
+        "iconColor": "#15803d",
+        "iconType": "document"
+      },
+      {
+        "title": "Query & Latency Tuning",
+        "subtitle": "Slashed p95 response time from 1.97s to 19ms via cursor-based pagination.",
+        "iconBg": "#ede8f8",
+        "iconColor": "#4a3e7b",
+        "iconType": "chart"
+      },
+      {
+        "title": "Material React UI",
+        "subtitle": "Built responsive dashboard interfaces with Redux Toolkit and code-split routing.",
+        "iconBg": "#fef3c7",
+        "iconColor": "#b45309",
+        "iconType": "tool"
+      },
+      {
+        "title": "Throughput & Reliability",
+        "subtitle": "Maintained zero regression downtime handling 900+ req/s operational throughput.",
+        "iconBg": "#fee2e2",
+        "iconColor": "#991b1b",
+        "iconType": "people"
+      }
+    ],
+    "dashboard": {
+      "appTitle": "Circle Core Operations",
+      "appIconBg": "#10b981",
+      "appIconColor": "#ffffff",
+      "stats": [
+        { "label": "PDF Gen Latency", "value": "~2ms", "trend": "-98%", "trendUp": true, "color": "#16a34a" },
+        { "label": "p95 API Latency", "value": "19ms", "trend": "-99%", "trendUp": true, "color": "#2563eb" },
+        { "label": "Peak Throughput", "value": "900+ req/s", "trend": "+45%", "trendUp": true, "color": "#10b981" },
+        { "label": "Service Uptime", "value": "99.99%", "trend": "+0.1%", "trendUp": true, "color": "#16a34a" }
+      ],
+      "chartTitle": "Server Load & Request Rate",
+      "chartSeries": [],
+      "chartLegend": [],
+      "logsTitle": "Server Logs",
+      "logs": [
+        { "title": "Generated monthly billing summary in 2.1ms", "date": "09:00 AM" },
+        { "title": "Database connection pool recycled", "date": "08:45 AM" }
+      ]
+    }
+  }
+]

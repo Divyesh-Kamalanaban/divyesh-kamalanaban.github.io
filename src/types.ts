@@ -1,19 +1,4 @@
-export interface Project {
-  id: string;
-  title: string;
-  description: string;
-  tags: string[];
-  url: string;
-  category?: 'ai' | 'infra' | 'data' | 'system';
-  image?: string;
-  icon?: string;
-  link?: string;
-  version?: string;
-  details?: {
-    status?: string;
-    keyStat?: string;
-    mission?: string;
-    implementationDetails?: string[];
-    keyTakeaways?: string;
-  };
-}
+export type { Project } from './data/projects';
+export type { ExperienceItem } from './data/experience';
+export type { Article } from './data/articles';
+export type { AboutData, SkillGroup } from './data/about';
