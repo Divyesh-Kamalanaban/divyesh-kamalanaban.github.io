@@ -1,0 +1,64 @@
+/* =============================================================================
+ * Material Design 3 Design System - Global Tokens
+ * Specification: Google Material Design 3 (https://m3.material.io/)
+ * ============================================================================= */
+
+:root {
+  /* Spacing System (Base: 4px) */
+  --md-sys-spacing-0: 0px;
+  --md-sys-spacing-1: 4px;
+  --md-sys-spacing-2: 8px;
+  --md-sys-spacing-3: 12px;
+  --md-sys-spacing-4: 16px;
+  --md-sys-spacing-5: 20px;
+  --md-sys-spacing-6: 24px;
+  --md-sys-spacing-7: 32px;
+  --md-sys-spacing-8: 40px;
+  --md-sys-spacing-9: 48px;
+  --md-sys-spacing-10: 64px;
+  --md-sys-spacing-11: 80px;
+  --md-sys-spacing-12: 96px;
+  --md-sys-spacing-13: 120px;
+
+  /* Shape System */
+  --md-sys-shape-none: 0px;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* Elevation System (Tonal + Contextual Shadows) */
+  --md-sys-elevation-level-0: 0px 0px 0px 0px transparent;
+  --md-sys-elevation-level-1: 0px 1px 3px 1px rgba(0, 0, 0, 0.08), 0px 1px 2px 0px rgba(0, 0, 0, 0.12);
+  --md-sys-elevation-level-2: 0px 2px 6px 2px rgba(0, 0, 0, 0.1), 0px 1px 2px 0px rgba(0, 0, 0, 0.12);
+  --md-sys-elevation-level-3: 0px 4px 8px 3px rgba(0, 0, 0, 0.12), 0px 1px 3px 0px rgba(0, 0, 0, 0.14);
+  --md-sys-elevation-level-4: 0px 6px 10px 4px rgba(0, 0, 0, 0.12), 0px 2px 3px 0px rgba(0, 0, 0, 0.15);
+  --md-sys-elevation-level-5: 0px 8px 12px 6px rgba(0, 0, 0, 0.14), 0px 4px 4px 0px rgba(0, 0, 0, 0.18);
+
+  /* State Layer Opacities */
+  --md-sys-state-hover-opacity: 0.08;
+  --md-sys-state-focus-opacity: 0.12;
+  --md-sys-state-pressed-opacity: 0.12;
+  --md-sys-state-dragged-opacity: 0.16;
+
+  /* Layout Grid Columns */
+  --md-sys-layout-max-width: 1280px;
+  --md-sys-layout-gutter: 24px;
+  --md-sys-layout-margin: 24px;
+}
+
+@media (min-width: 840px) {
+  :root {
+    --md-sys-layout-margin: 40px;
+    --md-sys-layout-gutter: 24px;
+  }
+}
+
+@media (max-width: 599px) {
+  :root {
+    --md-sys-layout-margin: 16px;
+    --md-sys-layout-gutter: 16px;
+  }
+}
