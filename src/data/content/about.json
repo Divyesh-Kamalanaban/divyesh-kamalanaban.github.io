@@ -1,47 +1,12 @@
 {
-  "title": "Solving Engineering with AI.",
   "narrative": [
-    "I work with a simple mission in mind — to solve engineering with AI. I experiment with niche technical domains, finding novelties and developing architectures that actually scale and matter in real-world environments.",
-    "My work bridges mathematical machine learning formulations with practical systems engineering — spanning aerospace telemetry at Airbus, smart power grid fault localization at NIT Trichy, embedded edge TinyML on ESP32-S3, and production full-stack software."
-  ],
-  "bio": [
-    "AI Engineer at Airbus currently working on artificial intelligence for flight control laws and engineering knowledge integration.",
-    "Pursuing a B.Tech in Electronics and Communication Engineering at SRM Institute of Science and Technology (Ramapuram) with a 9.21 CGPA, combining strong academic rigor with hands-on systems development."
-  ],
-  "education": [
-    {
-      "degree": "Bachelor of Technology in Electronics and Communication Engineering",
-      "institution": "SRM Institute of Science and Technology (Ramapuram), Tamil Nadu, India",
-      "period": "2023 – 2027",
-      "details": "Current CGPA: 9.21 / 10. Focus on Embedded Systems, Signal Processing, Machine Learning, and Communications."
-    }
+    "I'm interested in using AI and software to solve practical problems. I've worked on aircraft flight controls at Airbus, power grid research at NIT Trichy, and web applications at Circle Communications.",
+    "I'm currently pursuing a B.Tech at SRM Institute of Science and Technology. I also build open-source software, work with AI models, and share datasets and tools."
   ],
   "currentFocus": [
-    "AI for Flight Control Laws & engineering knowledge platforms at Airbus.",
-    "Adaptive post-quantum cryptography on edge microcontrollers (ESP32-S3).",
-    "Genomics-scale foundation model quantization (NF4, bitsandbytes on Hugging Face).",
-    "Developer tooling for local LLMs (checkyollama) & open TinyML benchmarks on Kaggle."
-  ],
-  "cards": [
-    {
-      "id": "domain-ai",
-      "title": "Domain-Grounded AI",
-      "description": "Formulating machine learning architectures grounded strictly in physics, aerodynamics, and domain constraints rather than generic heuristics."
-    },
-    {
-      "id": "edge-efficiency",
-      "title": "Resource-Adaptive Edge AI",
-      "description": "Deploying quantized neural networks onto memory-constrained microcontrollers (ESP32-S3) with autonomous runtime profile modulation."
-    },
-    {
-      "id": "systems-performance",
-      "title": "High-Throughput Systems",
-      "description": "Architecting resilient data layers and backend engines that slash p95 latencies by orders of magnitude under high concurrency."
-    },
-    {
-      "id": "open-tooling",
-      "title": "Developer Tooling & OSS",
-      "description": "Publishing validated tools on VS Code Marketplace, open datasets on Kaggle, and open-access quantized weights on Hugging Face to empower engineering communities."
-    }
+    "AI for aircraft flight controls",
+    "Security and machine learning on small devices",
+    "Making AI models run on less powerful hardware",
+    "Tools for running AI models locally"
   ]
 }

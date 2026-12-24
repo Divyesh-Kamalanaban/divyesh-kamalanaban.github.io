@@ -3,78 +3,42 @@
     "id": "checkyollama",
     "repo": "Divyesh-Kamalanaban/checkyollama",
     "repoUrl": "https://github.com/Divyesh-Kamalanaban/checkyollama",
-    "description": "First-class VS Code extension for Ollama Modelfiles with syntax highlighting, parameter validation, and one-click deployment.",
-    "language": "TypeScript",
-    "languageColor": { "bg": "#ede5f7", "text": "#4b3c7b" },
-    "prs": 12,
-    "issues": 4,
-    "stars": 28,
-    "bannerType": "ollama",
-    "platform": "github"
+    "description": "VS Code extension for Ollama Modelfiles with syntax highlighting, parameter checks, and deployment.",
+    "language": "TypeScript"
   },
   {
     "id": "nucleotide-transformer-quants",
     "repo": "Divyesh-Kamalanaban/nucleotide-transformer-quants",
     "repoUrl": "https://huggingface.co/Divyesh-Kamalanaban",
-    "description": "First NF4 4-bit quantization of InstaDeep's 2.5B parameter Genomics Foundation Model published on Hugging Face Model Hub.",
-    "language": "PyTorch / HF",
-    "languageColor": { "bg": "#e1f0fe", "text": "#1b5e8b" },
-    "prs": 6,
-    "issues": 2,
-    "stars": 34,
-    "bannerType": "transformers",
-    "platform": "huggingface"
+    "description": "A smaller version of InstaDeep's DNA model, available on Hugging Face.",
+    "language": "PyTorch / HF"
   },
   {
     "id": "esp32-ml-dsa-tinyml",
     "repo": "divyeshkamalanaban/esp32-ml-dsa-dataset",
     "repoUrl": "https://www.kaggle.com/datasets/divyeshkamalanaban/esp32-ml-dsa-resource-usage-dataset-for-tinyml",
-    "description": "ESP32 ML-DSA Resource Usage Dataset for TinyML: post-quantum lattice crypto memory, cycle & thermal benchmarks on microcontrollers.",
-    "language": "Kaggle Dataset",
-    "languageColor": { "bg": "#e0f7f8", "text": "#007380" },
-    "prs": 3,
-    "issues": 1,
-    "stars": 48,
-    "bannerType": "langchain",
-    "platform": "kaggle"
+    "description": "A dataset measuring memory use, speed, and temperature for post-quantum security on ESP32 devices.",
+    "language": "Kaggle Dataset"
   },
   {
     "id": "injector",
     "repo": "kirthivasanr/injector",
     "repoUrl": "https://github.com/kirthivasanr/injector",
-    "description": "External PR #2 Merged: Added text dump mode, custom keyboard shortcuts, and revamped UI/UX for Monaco, Ace & CodeMirror editors.",
-    "language": "JavaScript (PR Merged)",
-    "languageColor": { "bg": "#fef3c7", "text": "#b45309" },
-    "prs": 1,
-    "issues": 2,
-    "stars": 19,
-    "bannerType": "nextjs",
-    "platform": "github"
+    "description": "Merged pull request #2: Added text export, custom keyboard shortcuts, and improved the editor interface.",
+    "language": "JavaScript (PR Merged)"
   },
   {
     "id": "sleeqc",
     "repo": "Divyesh-Kamalanaban/sleeqc",
     "repoUrl": "https://github.com/Divyesh-Kamalanaban/sleeqc",
-    "description": "Adaptive Post-Quantum Cryptography & hybrid key exchange runtime optimized for ESP32-S3 microcontrollers.",
-    "language": "C++ / ESP-IDF",
-    "languageColor": { "bg": "#fee2e2", "text": "#991b1b" },
-    "prs": 8,
-    "issues": 3,
-    "stars": 45,
-    "bannerType": "onnxruntime",
-    "platform": "github"
+    "description": "Adaptive post-quantum security for ESP32-S3 devices.",
+    "language": "C++ / ESP-IDF"
   },
   {
     "id": "gridifix",
     "repo": "Divyesh-Kamalanaban/gridifix",
     "repoUrl": "https://github.com/Divyesh-Kamalanaban/gridifix",
-    "description": "Single-bus fault detection and Decoupled Linear Power Flow (DLPF) solver for CIGRE-MV distribution networks.",
-    "language": "Python / ML",
-    "languageColor": { "bg": "#e1f0fe", "text": "#1b5e8b" },
-    "prs": 5,
-    "issues": 1,
-    "stars": 39,
-    "bannerType": "evals",
-    "platform": "github"
+    "description": "Machine learning for finding faults in power grids, with a faster power flow solver.",
+    "language": "Python / ML"
   }
 ]

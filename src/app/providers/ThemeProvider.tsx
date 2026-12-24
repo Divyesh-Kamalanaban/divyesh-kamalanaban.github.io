@@ -20,7 +20,7 @@ function getPreferredTheme(): ThemeMode {
     const legacy = localStorage.getItem('m3-portfolio-theme');
     if (legacy === 'light' || legacy === 'dark' || legacy === 'system') return legacy;
   } catch { /* Storage may be disabled by the browser. */ }
-  return 'system';
+  return 'light';
 }
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
