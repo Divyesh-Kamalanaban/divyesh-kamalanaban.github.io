@@ -1,11 +1,5 @@
 import projectsData from './content/projects.json';
 
-export interface ProjectTag {
-  text: string;
-  bg: string;
-  color: string;
-}
-
 export interface Project {
   id?: string;
   slug: string;
@@ -18,9 +12,6 @@ export interface Project {
   category?: 'embedded' | 'ml' | 'systems' | 'tooling' | 'full-stack';
   featured?: boolean;
   image?: string;
-  bannerType?: 'sleeqc' | 'gridifix' | 'sea-quenced' | 'tortovoice' | 'zeeksight' | 'more-projects';
-  keyStat?: string;
-  tags?: ProjectTag[];
   repositoryUrl?: string;
   demoUrl?: string;
   mission?: string;

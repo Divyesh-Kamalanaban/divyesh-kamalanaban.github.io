@@ -4,7 +4,6 @@
     "title": "GitHub Foundations",
     "issuer": "GitHub",
     "date": "Jun 2025",
-    "iconBg": "#f0f4f8",
     "iconType": "github",
     "url": "https://www.credly.com/badges/17cdbe3f-45d4-41a1-a4e0-ab10af8b5039"
   },
@@ -13,7 +12,6 @@
     "title": "Getting Started with Artificial Intelligence",
     "issuer": "IBM",
     "date": "Jan 2026",
-    "iconBg": "#edf5ff",
     "iconType": "ibm",
     "url": "https://www.credly.com/badges/873ce863-3069-40ae-9df1-243db31ec1d3"
   },
@@ -22,7 +20,6 @@
     "title": "Python for Data Science, AI & Development",
     "issuer": "IBM",
     "date": "Jan 2025",
-    "iconBg": "#edf5ff",
     "iconType": "ibm",
     "url": "https://www.coursera.org/account/accomplishments/verify/7JWDMFOLSLDE"
   },
@@ -31,7 +28,6 @@
     "title": "Introduction to Software Engineering",
     "issuer": "IBM",
     "date": "Jun 2025",
-    "iconBg": "#edf5ff",
     "iconType": "ibm",
     "url": "https://www.coursera.org/account/accomplishments/verify/Q1MS2JYTMFRU"
   },
@@ -40,7 +36,6 @@
     "title": "Programming with JavaScript",
     "issuer": "Meta",
     "date": "Apr 2025",
-    "iconBg": "#e1f0fe",
     "iconType": "meta",
     "url": "https://www.coursera.org/account/accomplishments/verify/CON85YOUUE3P"
   },
@@ -49,7 +44,6 @@
     "title": "Introduction to Front-End Development",
     "issuer": "Meta",
     "date": "Dec 2024",
-    "iconBg": "#e1f0fe",
     "iconType": "meta",
     "url": "https://www.coursera.org/account/accomplishments/verify/81IMWRONZSYJ"
   },
@@ -58,7 +52,6 @@
     "title": "AI For Entrepreneurship",
     "issuer": "Intel",
     "date": "Dec 2024",
-    "iconBg": "#e0f2fe",
     "iconType": "intel",
     "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/artificial-intelligence/overview.html"
   },
@@ -67,7 +60,6 @@
     "title": "MongoDB Basics for Students",
     "issuer": "MongoDB",
     "date": "Jun 2025",
-    "iconBg": "#e6fbf1",
     "iconType": "mongodb",
     "url": "https://learn.mongodb.com/c/9fae9c6f-1542-46bb-a4ce-8f819dfe6b04"
   },
@@ -76,7 +68,6 @@
     "title": "Frontend Developer (React) Certificate",
     "issuer": "HackerRank",
     "date": "Dec 2024",
-    "iconBg": "#e8f7ee",
     "iconType": "hackerrank",
     "url": "https://www.hackerrank.com/certificates/9de990d8b066"
   },
@@ -85,7 +76,6 @@
     "title": "Python (Basic)",
     "issuer": "HackerRank",
     "date": "Jan 2025",
-    "iconBg": "#e8f7ee",
     "iconType": "hackerrank",
     "url": "https://www.hackerrank.com/certificates/843c4c4c5644"
   },
@@ -94,7 +84,6 @@
     "title": "Problem Solving (Basic)",
     "issuer": "HackerRank",
     "date": "Dec 2024",
-    "iconBg": "#e8f7ee",
     "iconType": "hackerrank",
     "url": "https://www.hackerrank.com/certificates/f20d0005336b"
   },
@@ -103,7 +92,6 @@
     "title": "React (Basic)",
     "issuer": "HackerRank",
     "date": "Jul 2024",
-    "iconBg": "#e8f7ee",
     "iconType": "hackerrank",
     "url": "https://www.hackerrank.com/certificates/6D5803129F99"
   }

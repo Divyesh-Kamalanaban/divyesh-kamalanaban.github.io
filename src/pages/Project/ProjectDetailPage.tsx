@@ -20,10 +20,9 @@ export default function ProjectDetailPage() {
   return (
     <article className="page-width page-content project-detail">
       <Link className="text-link back-link" to="/work"><ArrowLeft size={16} /> All projects</Link>
-      <span className="eyebrow">{project.category?.replace('-', ' ') || 'Project'} / {project.year}</span>
-      <h1 className="page-title">{project.title}<span className="accent">.</span></h1>
+      <h1 className="page-title">{project.title}</h1>
       <p className="page-lede">{project.shortDescription}</p>
-      <div className="detail-cover">{project.image ? <img src={project.image} alt="" /> : <span>{project.title}</span>}</div>
+      {project.image && <div className="detail-cover"><img src={project.image} alt="" /></div>}
       <ProjectDetails project={project} />
       {next && <Link className="next-project" to={`/work/${next.slug}`}>
         <span><small>Next project</small><strong>{next.title}</strong></span><ArrowUpRight size={24} />

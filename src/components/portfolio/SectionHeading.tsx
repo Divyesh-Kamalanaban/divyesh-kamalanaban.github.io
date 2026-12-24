@@ -1,18 +1,14 @@
 import type { ReactNode } from 'react';
 
 interface SectionHeadingProps {
-  eyebrow: string;
   title: string;
-  description?: string;
   action?: ReactNode;
 }
 
-export function SectionHeading({ eyebrow, title, description, action }: SectionHeadingProps) {
+export function SectionHeading({ title, action }: SectionHeadingProps) {
   return (
     <div className="section-heading">
-      <div><span className="eyebrow">{eyebrow}</span><h2>{title}</h2>
-        {description && <p className="section-description">{description}</p>}
-      </div>
+      <h2>{title}</h2>
       {action && <div className="section-action">{action}</div>}
     </div>
   );

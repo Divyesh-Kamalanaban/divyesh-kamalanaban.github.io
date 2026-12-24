@@ -17,7 +17,7 @@ export const experiences: ExperienceItem[] = [
     role: 'Artificial Intelligence Intern — Flight Control Laws',
     period: '2025 – Present',
     location: 'Bangalore, India',
-    description: 'Investigating neuro-symbolic and deep learning architectures for flight control law modeling and aerodynamic sensor telemetry verification.',
+    description: 'Researching AI models for aircraft flight controls and checking aircraft sensor data.',
     accomplishments: [
       'Researched AI/ML formulations for modeling flight control law parameters under volatile atmospheric conditions.',
       'Developed data preprocessing workflows for multi-channel aircraft sensor telemetry, handling high-frequency noise and missing frames.',
@@ -32,7 +32,7 @@ export const experiences: ExperienceItem[] = [
     role: 'Machine Learning Research Intern',
     period: 'May 2025 – Jul 2025',
     location: 'Tiruchirappalli, India',
-    description: 'Designed and implemented a modular fault detection and localization engine for CIGRE-MV power distribution networks using machine learning and fast power flow approximations.',
+    description: 'Built machine learning models to detect and locate faults in power grids, using a faster way to calculate power flow.',
     accomplishments: [
       'Architected a multi-tier random forest ensemble in Python, achieving 92% fault detection and 100% fault localization accuracy on CIGRE benchmark grids.',
       'Synthesized more than 21,000 labeled power grid scenarios with pandapower to strengthen the supervised learning dataset across diverse load distributions.',
@@ -48,7 +48,7 @@ export const experiences: ExperienceItem[] = [
     role: 'Full Stack Developer Intern',
     period: 'May 2024 – Jun 2024',
     location: 'Remote',
-    description: 'Engineered backend microservices and high-throughput invoice generation modules for internal operational prototypes.',
+    description: 'Built backend services and faster invoice generation for internal applications.',
     accomplishments: [
       'Built a responsive React interface with Material Design components and Redux Toolkit state management.',
       'Engineered an asynchronous PDF generation module using PDFKit, producing structured documents in ~2ms with streaming HTTP delivery.',

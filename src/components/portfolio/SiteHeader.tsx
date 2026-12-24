@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { ArrowUpRight, Menu, Moon, Sun, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import { useTheme } from '../../app/providers/ThemeProvider';
 
 const links = [
@@ -17,17 +17,13 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="page-width header-inner">
         <NavLink className="brand" to="/" onClick={() => setMenuOpen(false)}>
-          <span className="brand-mark" aria-hidden="true">D</span>
-          <span>Divyesh K<span className="brand-period">.</span></span>
+          <span>Divyesh K</span>
         </NavLink>
         <nav aria-label="Primary navigation" className={menuOpen ? 'header-links is-open' : 'header-links'}>
           {links.map(({ label, to }) => (
             <NavLink key={to} to={to} end={to === '/'} onClick={() => setMenuOpen(false)}
               className={({ isActive }) => isActive ? 'nav-link is-active' : 'nav-link'}>{label}</NavLink>
           ))}
-          <a className="nav-link nav-resume" href="/Divyesh_K_Resume.pdf" target="_blank" rel="noopener noreferrer">
-            Resume <ArrowUpRight size={14} />
-          </a>
         </nav>
         <div className="header-actions">
           <button className="icon-control" type="button" onClick={toggleTheme}
